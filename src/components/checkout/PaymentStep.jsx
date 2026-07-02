@@ -1,5 +1,6 @@
 import { BANK_OPTIONS } from "@/data/checkoutDefaults";
-import CreditCardPreview, { useCardInputHandlers } from "@/components/checkout/CreditCardPreview";
+import CreditCardPreview from "@/components/checkout/CreditCardPreview";
+import { useCardInputHandlers } from "@/hooks/useCardInputHandlers";
 
 export default function PaymentStep({
   paymentMethod,

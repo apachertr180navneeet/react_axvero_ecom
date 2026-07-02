@@ -1,4 +1,3 @@
-import { useMemo } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import AccountSidebar from "@/components/account/AccountSidebar";
 import AddressesPanel from "@/components/account/AddressesPanel";

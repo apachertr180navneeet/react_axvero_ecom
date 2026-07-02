@@ -40,7 +40,7 @@ function MustHaveCard({ id, onWishlist }) {
 
 export default function SpringMustHaves() {
   const [emblaRef, emblaApi] = useEmblaCarousel({ loop: false });
-  const [_wishlist, setWishlist] = useState(new Set());
+  const [, setWishlist] = useState(new Set());
 
   const scrollPrev = useCallback(() => emblaApi?.scrollPrev(), [emblaApi]);
   const scrollNext = useCallback(() => emblaApi?.scrollNext(), [emblaApi]);
