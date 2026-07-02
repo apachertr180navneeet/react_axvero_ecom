@@ -1,0 +1,242 @@
+/* Mobile responsive fixes — supplements axvero.css */
+
+html {
+  -webkit-text-size-adjust: 100%;
+  overflow-x: clip;
+}
+
+body {
+  overflow-x: clip;
+  min-width: 0;
+}
+
+#root {
+  overflow-x: clip;
+  min-width: 0;
+}
+
+img,
+video {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Mobile offcanvas above sticky header */
+.mobile-offcanvas.show {
+  z-index: 1060 !important;
+}
+
+.offcanvas-backdrop.show {
+  z-index: 1055 !important;
+}
+
+/* Section headers stack on small screens */
+@media (max-width: 767.98px) {
+  .trending-custom-header,
+  .footwear-custom-header,
+  .new-col-header,
+  .decor-custom-header {
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: flex-start;
+  }
+
+  .trending-title-area,
+  .footwear-title-area {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .trending-title-main,
+  .footwear-title-main,
+  .new-col-section-title,
+  .decor-custom-title {
+    font-size: 1.5rem !important;
+  }
+
+  .must-have-section-title {
+    font-size: 1.15rem;
+  }
+
+  .trending-nav-arrows,
+  .footwear-nav-arrows {
+    width: 100%;
+    justify-content: flex-end;
+  }
+
+  .must-haves-section .d-flex.justify-content-between {
+    gap: 12px;
+  }
+
+  .hero-section {
+    padding-top: 0;
+  }
+
+  .hero-image-col {
+    margin-top: 1rem;
+  }
+
+  .campaign-custom-section {
+    padding: 60px 0;
+  }
+
+  .footwear-custom-section,
+  .trending-section,
+  .highlights-custom-section,
+  .offer-banner-custom,
+  .new-collection-custom-section,
+  .must-haves-section {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .container-fluid.px-3,
+  .container-fluid.px-4 {
+    padding-left: 12px !important;
+    padding-right: 12px !important;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .brand-logo-custom .logo-ax {
+    font-size: 1.1rem;
+  }
+
+  .brand-logo-custom .logo-text {
+    font-size: 0.55rem;
+  }
+
+  .mobile-header-controls {
+    gap: 2px !important;
+  }
+
+  .mobile-icon-btn,
+  .mobile-hamburger-btn {
+    width: 36px;
+    height: 36px;
+    font-size: 1rem;
+  }
+
+  .mobile-icon-btn svg,
+  .mobile-hamburger-btn svg {
+    width: 1.1rem;
+    height: 1.1rem;
+  }
+
+  .highlights-custom-title {
+    font-size: 2.2rem !important;
+  }
+
+  .highlights-custom-subtitle {
+    padding: 0 12px;
+  }
+
+  .offer-center-title {
+    font-size: 1.8rem !important;
+  }
+
+  .deck-giant-text {
+    font-size: 3.5rem !important;
+  }
+
+  .plants-categories-title {
+    font-size: 1.6rem !important;
+  }
+
+  .site-footer .footer-brand {
+    font-size: 1.6rem;
+  }
+
+  .footer-newsletter {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .footer-newsletter input {
+    padding: 12px 16px !important;
+    border-radius: 8px;
+  }
+
+  .footer-newsletter button {
+    width: 100%;
+    border-radius: 8px;
+    position: static !important;
+  }
+
+  .back-to-top {
+    bottom: 16px;
+    right: 16px;
+    width: 42px;
+    height: 42px;
+  }
+
+  .btn-axvero.btn-lg {
+    padding: 10px 24px !important;
+    font-size: 0.9rem;
+  }
+
+  .hero-stats {
+    gap: 16px;
+  }
+
+  .hero-stat h3 {
+    font-size: 1.2rem;
+  }
+
+  .new-col-all-collections-btn,
+  .decor-all-collections-btn {
+    padding: 10px 20px;
+    font-size: 0.82rem;
+  }
+
+  .campaign-shop-btn {
+    font-size: 0.85rem;
+    padding: 10px 20px;
+  }
+}
+
+/* Safe area for notched devices */
+@supports (padding: max(0px)) {
+  .main-header .container,
+  .mobile-offcanvas-footer,
+  .back-to-top {
+    padding-left: max(12px, env(safe-area-inset-left));
+    padding-right: max(12px, env(safe-area-inset-right));
+  }
+
+  .back-to-top {
+    bottom: max(16px, env(safe-area-inset-bottom));
+    right: max(16px, env(safe-area-inset-right));
+  }
+}
+
+/* Touch-friendly tap targets */
+@media (hover: none) and (pointer: coarse) {
+  .mobile-nav-item a,
+  .mobile-chip,
+  .trending-tab-btn,
+  .footwear-tab-btn,
+  .must-have-nav-btn,
+  .trending-nav-arrow,
+  .footwear-nav-arrow {
+    min-height: 44px;
+  }
+
+  .dropdown-item {
+    padding: 12px 16px;
+  }
+}
+
+/* Prevent embla / slider overflow */
+.must-haves-section .overflow-hidden,
+.trending-slider-wrapper,
+.footwear-slider-wrapper {
+  overflow: hidden;
+  width: 100%;
+}
+
+.must-haves-section .embla-slide,
+.must-haves-section .flex-shrink-0 {
+  flex: 0 0 100%;
+  min-width: 0;
+}

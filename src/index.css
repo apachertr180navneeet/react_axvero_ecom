@@ -1,0 +1,25 @@
+@layer theme, base, components, utilities;
+
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+@import "bootstrap/dist/css/bootstrap.min.css";
+@import "./styles/axvero.css";
+@import "./styles/responsive-fixes.css";
+@import "./styles/auth.css";
+@import "./styles/cart.css";
+@import "./styles/checkout.css";
+@import "./styles/account.css";
+@import "./styles/corporate-pages.css";
+
+@theme {
+  --color-primary: #6a0dad;
+  --color-primary-dark: #4b097a;
+  --color-primary-light: #a855f0;
+  --font-sans: "Poppins", sans-serif;
+  --font-display: "Playfair Display", serif;
+  --font-accent: "Caveat", cursive;
+}
+
+span.fw-bold.text-purple {
+  font-size: 12px;
+}
